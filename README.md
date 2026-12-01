@@ -1,5 +1,5 @@
 # Career Quest
-
+https://github.com/mnhemon357-cyber/website-prompt-/blob/965c0bcb7a70ef7b3a4aa5ccd446cb8c2e6be9e3/index.html
 A game-style roadmap with two tracks: **Enterprise Architect** and **Firmware Writer**. Tick quests to earn XP, level up, unlock the next stage, and beat each stage's boss (a certification or open-source proof of work). Open-source and vendor-neutral credentials (Linux Foundation, CNCF, RISC-V, The Open Group, iSAQB) are marked on every boss.
 
 Single file, no build step, no dependencies. Progress is saved in the browser only.
